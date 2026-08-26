@@ -239,8 +239,7 @@ The team will use two existing D-Robotics RDK X5 robot platforms with:
 
 - monocular RGB cameras;
 - IMUs;
-- ROS 2;
-- onboard compute.
+- onboard compute RDK X5.
 
 A LiDAR, where available, will be used only for evaluation/ground truth and not as an input to the visual SLAM system.
 
